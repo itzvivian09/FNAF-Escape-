@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Bon Bon's Last Call</title>
+    <link rel="icon" type="image/png" href="images/bonbon.webp" />
+  </head>
+
+  <body>
+    <!-- TOP ROW -->
+    <div class="upperRow">
+      <!-- Circuit Box -->
+      <div class="box">
+        <img
+          src="images/circit.png"
+          id="circuitImage"
+          onclick="showModal()"
+          class="clickable4"
+        />
+      </div>
+      <!-- Phone -->
+      <div class="box">
+        <img src="images/phone.png" onclick="openModal3()" class="clickable4" />
+      </div>
+    </div>
+
+    <!-- BOTTOM ROW -->
+
+    <div class="lowerRow">
+      <div class="box"></div>
+
+      <!-- Vent -->
+      <!-- Vent -->
+      <div class="roomChange" id="ventEntrance" onclick="enterNextRoom()">
+        <div class="vent center-content" id="vent">
+          <img
+            src="images/wind-ventilation-icon-cartoon-style-vector-removebg-preview.png"
+          />
+        </div>
+      </div>
+
+      <div class="box"></div>
+    </div>
+
+    <!-- CIRCUIT MODAL -->
+    <div class="myModal" id="myModal">
+      <span class="close" onclick="hideModal()">&times;</span>
+
+      <!-- LEFT SIDE: FOUR CLICKABLE BUTTONS -->
+      <div class="squareSides">
+        <div class="button"></div>
+        <div class="blue button cycle-btn"></div>
+        <div class="purple button cycle-btn"></div>
+        <div class="red button cycle-btn"></div>
+        <div class="yellow button cycle-btn"></div>
+        <div class="button"></div>
+      </div>
+
+      <div class="middleSide"></div>
+
+      <!-- RIGHT SIDE: DECORATIVE BUTTONS -->
+      <div class="squareSides">
+        <div class="button"></div>
+        <div class="red button"></div>
+        <div class="blue button"></div>
+        <div class="yellow button"></div>
+        <div class="purple button"></div>
+        <div class="button"></div>
+      </div>
+    </div>
+
+    <!-- TASK MODAL -->
+    <div class="modal2" id="myModal2">
+      <span class="close2" onclick="hideModal2()">&times;</span>
+
+      <p><b>Task</b></p>
+
+      <p>
+        Untangle wires to get the power working. Unscramble word to unlock a
+        phone number. If needed click the hint for help. Crawl through the vent
+        to escape
+      </p>
+    </div>
+
+    <!-- PHONE MODAL -->
+    <div class="modal3" id="myModal3">
+      <!-- Instructions -->
+      <div class="phoneInstructions">
+        <p><b>Instructions</b></p>
+        <p>1. Unscramble the word.</p>
+        <p>2. Use the cipher to decode the phone number.</p>
+        <p>3. Enter the correct phone number.</p>
+      </div>
+
+      <span class="close3" onclick="hideModal3()">&times;</span>
+
+      <button onclick="showHint3()">HINT</button>
+      <div class="topRow">
+        <div class="topRowLeft">
+          <img src="images/Unknown-2.png" id="tangledWord" />
+        </div>
+
+        <div class="topRowMiddle center-content">
+          <div class="wordAnswer">
+            <div class="letterSlots">
+              <input maxlength="1" />
+              <input maxlength="1" />
+              <input maxlength="1" />
+              <input maxlength="1" />
+              <input maxlength="1" />
+              <input maxlength="1" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MIDDLE ROW: DECODER -->
+      <div class="middleRow">
+        <img src="images/Glitchy Neon Green Cypher Grid.png" />
+      </div>
+
+      <!-- PHONE NUMBER LABEL -->
+      <div class="tinyRow">
+        <div class="tinyRowLeft">
+          <img src="images/Neon Glitch Phone Number Sign.png" />
+        </div>
+
+        <div class="tinyRowRight center-content">
+          <div class="phoneAnswer">
+            <div class="phoneNumber">
+              <input maxlength="12" />
+            </div>
+          </div>
+        </div>
+      </div>    
+    </div>
+
+    <!-- HINT MODAL -->
+    <!-- HINT MODAL -->
+    <div class="hintModal center-content" id="hintModal">
+      <span class="closeHint" onclick="hideHint3()">&times;</span>
+
+      <img src="images/jumpscare.gif" />
+
+      <p>Meet BON BON</p>
+    </div>
+    <audio
+      id="cheer"
+      src="sound/FNAF Kids Cheering - Gaming Sound Effect (HD).mp3"
+    ></audio>
+
+    <audio id="jumpscareSound" src="sound/jumpscare.mp3"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
