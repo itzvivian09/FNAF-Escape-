@@ -178,7 +178,7 @@ function hideHint3() {
   document.getElementById("myModal3").style.display = "flex";
 }
 function nextEscapeRoomPage() {
-  window.location.href = "https://6h583p.csb.app/";
+  window.location.href = "https://jpnumberone.github.io/Sister-Location-Escape/";
 }
 function enterNextRoom() {
   if (canChangeRoom == true) {
