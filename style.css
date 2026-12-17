@@ -221,7 +221,7 @@ img {
 /* CLOSE BUTTONS */
 
 .close2 {
-  color: yellow;
+  color: #aaaaaa;
   position: fixed;
   top: 20%;
   right: 70%;
@@ -231,7 +231,7 @@ img {
 }
 
 .close3 {
-  color: yellow;
+  color: #aaaaaa;
   position: fixed;
   top: 5%;
   right: 8%;
@@ -241,7 +241,7 @@ img {
 }
 
 .close {
-  color: yellow;
+  color: #aaaaaa;
   position: fixed;
   top: 13%;
   right: 60%;
@@ -359,7 +359,8 @@ img {
   padding: 10px;
   text-align: center;
 
-  border: 2px solid yellow;
+  border: 2px solid   #58ff58;
+  ;
 }
 .clickable4 {
   transition: 0.3s;
@@ -383,4 +384,8 @@ img {
   background-color: green;
   color: white;
   border: 2px solid green;
+}
+
+.phone-dim {
+  filter: brightness(0.70);
 }
