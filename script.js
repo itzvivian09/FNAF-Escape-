@@ -35,7 +35,7 @@ cycleButtons.forEach((button, index) => {
     button.style.backgroundColor = selectedColor;
     currentColors[index] = selectedColor;
 
-    currentIndex = (currentIndex + 1) colorCycle.length;
+    currentIndex = (currentIndex + 1) % colorCycle.length;
 
     checkPuzzle();
   });
